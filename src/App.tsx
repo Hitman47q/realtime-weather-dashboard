@@ -10,7 +10,7 @@ import type { Coords } from './types'
 import LocationDropdown from './components/dropdowns/LocationDropdown'
 
 function App() {
-  const [coords, setCoords] = useState<Coords>({lat: 33.57, lon: 36.29})
+  const [coords, setCoords] = useState<Coords>({lat: 50, lon: 60})
   const [location, setLocation] = useState('Tokyo')
 
   // const {data2} = useQuery({
