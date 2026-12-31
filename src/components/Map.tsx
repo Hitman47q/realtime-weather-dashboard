@@ -9,8 +9,9 @@ import type { Coords } from '../types';
 const customMarkerIcon = new L.Icon({
     iconUrl: markerIcon,
     shadowUrl: markerShadow,
-    iconSize:[10,10],
-    iconAnchor:[5,10],
+    iconSize:[30,50],
+    iconAnchor:[15,50],
+    shadowSize:[52,50]
 });
 
 type Props = {
