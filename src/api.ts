@@ -1,3 +1,4 @@
+import { geocodingResultSchema } from "./schemas/geocodeSchema";
 import { weather7DaySchema } from "./schemas/weatherSchema";
 
 export async function getWeather({lat, lon}: {lat: number, lon: number}){
@@ -6,4 +7,11 @@ export async function getWeather({lat, lon}: {lat: number, lon: number}){
     const weather = weather7DaySchema.parse(data);
     return weather;
 }
-
+export async function getGeocode(location: string) {
+    const query = location.replace(/\s*\(.*?\)/g, "").trim();
+    const res = await fetch(`https://geocoding-api.open-meteo.com/v1/search?name=${encodeURIComponent(query)}&count=1&language=en&format=json`)
+    const data2 = await res.json()
+    const match = data2.results?.[0]
+    if(!match) throw new Error(`No Location Found for "${location}"`)
+    return geocodingResultSchema.parse(data2)
+}
