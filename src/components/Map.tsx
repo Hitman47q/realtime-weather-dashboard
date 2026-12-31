@@ -2,7 +2,15 @@ import React, { useEffect, useRef } from 'react'
 import L from 'leaflet'
 import 'leaflet/dist/leaflet.css'
 import { MapContainer, useMap, TileLayer, Marker } from 'react-leaflet';
+import markerIcon from 'leaflet/dist/images/marker-icon.png';
+import markerShadow from 'leaflet/dist/images/marker-shadow.png';
 import type { Coords } from '../types';
+
+const customMarkerIcon = new L.Icon({
+    iconUrl: markerIcon,
+    shadowUrl: markerShadow,
+    popupAnchor: [1, -34],  
+});
 
 type Props = {
     coords: Coords
@@ -14,7 +22,7 @@ export default function Map({ coords, onMapClick }: Props) {
     return (
         <MapContainer center={[lat, lon]} zoom={13} style={{ height: '500px', width: '572px' }}>
             <TileLayer url="https://{s}.tile.openstreetmap.org/{z}/{x}/{y}.png" />
-            <Marker position={[lat, lon]} />
+            <Marker position={[lat, lon]} icon={customMarkerIcon}/>
             <MapClick onMapClick={onMapClick} />
         </MapContainer>
     )
