@@ -18,11 +18,13 @@ You have two options:
 1- ether you can pull the hole thing into your pc:
 
 ```
-git clone 
+git clone https://github.com/Hitman47q/realtime-weather-dashboard.git 
 ```
 and then run it using this command:
 
-``` npm run dev ```
+```
+npm run dev
+```
 
 doing makes you able to see the project inside a browser on localhost:5173
 
