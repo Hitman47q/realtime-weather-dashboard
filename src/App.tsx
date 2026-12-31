@@ -13,10 +13,10 @@ function App() {
   const [coords, setCoords] = useState<Coords>({lat: 33.57, lon: 36.29})
   const [location, setLocation] = useState('Tokyo')
 
-  const {data2} = useQuery({
-    queryKey: ['geocode', location],
-    queryFn: () => getGeocode(location)
-  })
+  // const {data2} = useQuery({
+  //   queryKey: ['geocode', location],
+  //   queryFn: () => getGeocode(location)
+  // })
   
   const onMapClick = (lat:number, lon:number) => {
     setCoords({lat, lon})
