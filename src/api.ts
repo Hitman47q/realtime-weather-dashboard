@@ -1,4 +1,3 @@
-
 import { geocodingResultSchema, geocodingSchema } from "./schemas/geocodeSchema";
 import { weather7DaySchema } from "./schemas/weatherSchema";
 

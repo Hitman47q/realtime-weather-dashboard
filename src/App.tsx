@@ -9,12 +9,14 @@ import { useState } from 'react'
 import type { Coords } from './types'
 import LocationDropdown from './components/dropdowns/LocationDropdown'
 import { cities } from './components/dropdowns/KnownLocations'
+import MapTypeDropdown from './components/dropdowns/MapTypeDropdown'
 
 const DEFAULT_COORDS: Coords = {lat: 0, lon: 0}
 
 function App() {
   const [coordinates, setCoords] = useState<Coords>(DEFAULT_COORDS)
   const [location, setLocation] = useState('Tokyo')
+  const [mapType, setMapType] = useState('none')
 
   const selectedCity = cities.find((c) => c.value === location)
   
@@ -32,10 +34,12 @@ function App() {
 
   return (
     <>
-
     <div className='flex flex-col gap-8'>
-      <LocationDropdown location={location} setLocation={setLocation} />
-      <Map coords={coords} onMapClick={onMapClick} />
+      <div className='flex gap-8'>
+        <LocationDropdown location={location} setLocation={setLocation} />
+        <MapTypeDropdown mapType={mapType} setMapType={setMapType}/>
+      </div>
+      <Map coords={coords} onMapClick={onMapClick} mapType={mapType}/>
       <CurrentForecast data={data} />
       <HourlyForecast data={data} />
       <DailyForecast data={data} />

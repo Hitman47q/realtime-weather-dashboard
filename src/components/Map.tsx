@@ -14,17 +14,20 @@ const customMarkerIcon = new L.Icon({
     shadowSize:[52,50]
 });
 
+const API_KEY = import.meta.env.VITE_API_KEY
+
 type Props = {
     coords: Coords
     onMapClick: (lat: number, lon: number) => void
+    mapType: string
 }
 
-export default function Map({ coords, onMapClick }: Props) {
+export default function Map({ coords, onMapClick, mapType }: Props) {
     const {lat, lon} = coords
     return (
         <MapContainer center={[lat, lon]} zoom={13} style={{ height: '500px', width: '572px' }}>
             <TileLayer url="https://{s}.tile.openstreetmap.org/{z}/{x}/{y}.png" />
-            <TileLayer url={`https://tile.openweathermap.org/map/{layer}/{z}/{x}/{y}.png?appid={API key}`} />
+            <TileLayer url={`https://tile.openweathermap.org/map/${mapType}/{z}/{x}/{y}.png?appid=${API_KEY}`} />
             <Marker position={[lat, lon]} icon={customMarkerIcon}/>
             <MapClick onMapClick={onMapClick} coords={coords} />
         </MapContainer>
