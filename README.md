@@ -1,75 +1,37 @@
-# React + TypeScript + Vite
+# A Simple Not Completed Weather Dashboard That I Made To Start Learning React-js
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+It's a new experience to code for a continues 10h in one sit, it's so good to feel that you achieved something.
+This will be the best gift for myself for the new year to remember that everything is achievable if we just believed in it "BELIEVE IN YOURSELF YOU HAVE THE ABLITITY TO DO WHATEVER YOU WANT, KEEP GOING I'M PROUD OF YOU" ( the old you :) ).
 
-Currently, two official plugins are available:
+## What I Used In This Project
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Oxc](https://oxc.rs)
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/)
+Leaflet (for the interactive map)
+Open Meteo (for real-time weather description api)
+Svgr (for making SVGs a react component to use easily)
+Tailwind (for style (if there is any))
+OpenWeatherMap (for weather icons api)
 
-## React Compiler
+## How You Can Have A Look
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
+You have two options:
 
-## Expanding the ESLint configuration
-
-If you are developing a production application, we recommend updating the configuration to enable type-aware lint rules:
-
-```js
-export default defineConfig([
-  globalIgnores(['dist']),
-  {
-    files: ['**/*.{ts,tsx}'],
-    extends: [
-      // Other configs...
-
-      // Remove tseslint.configs.recommended and replace with this
-      tseslint.configs.recommendedTypeChecked,
-      // Alternatively, use this for stricter rules
-      tseslint.configs.strictTypeChecked,
-      // Optionally, add this for stylistic rules
-      tseslint.configs.stylisticTypeChecked,
-
-      // Other configs...
-    ],
-    languageOptions: {
-      parserOptions: {
-        project: ['./tsconfig.node.json', './tsconfig.app.json'],
-        tsconfigRootDir: import.meta.dirname,
-      },
-      // other options...
-    },
-  },
-])
+1- ether you can pull the hole thing into your pc:
 
 ```
-
-You can also install [eslint-plugin-react-x](https://npmx.dev/package/eslint-plugin-react-x) and [eslint-plugin-react-dom](https://npmx.dev/package/eslint-plugin-react-dom) for React-specific lint rules:
-
-```js
-// eslint.config.js
-import reactX from 'eslint-plugin-react-x'
-import reactDom from 'eslint-plugin-react-dom'
-
-export default defineConfig([
-  globalIgnores(['dist']),
-  {
-    files: ['**/*.{ts,tsx}'],
-    extends: [
-      // Other configs...
-      // Enable lint rules for React
-      reactX.configs['recommended-typescript'],
-      // Enable lint rules for React DOM
-      reactDom.configs.recommended,
-    ],
-    languageOptions: {
-      parserOptions: {
-        project: ['./tsconfig.node.json', './tsconfig.app.json'],
-        tsconfigRootDir: import.meta.dirname,
-      },
-      // other options...
-    },
-  },
-])
+git clone https://github.com/Hitman47q/realtime-weather-dashboard.git 
+```
+and then run it using this command:
 
 ```
+npm run dev
+```
+
+doing makes you able to see the project inside a browser on localhost:5173
+
+2- or you can just open this link in your browser and it will take you to the app [Weather App](https://realtime-weather-dashboard.pages.dev/)
+
+## More Info
+
+This project was mainly made not just for clanker offer, but it's a thing i wanted to do for a long time but i didn't have the time, and when clanker offered ai subs for how much hours you spend coding i thought that this is the right time to start learning a new thing, it just feels good to do something new to you
+
+Hopefully i can make even more things ( complete ones not like this one :) ) in the future and have my dreams come true, thanks clanker for giving me the reason to start.
