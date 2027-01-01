@@ -1,19 +1,23 @@
 import { Select, SelectContent, SelectGroup, SelectItem, SelectTrigger, SelectValue } from "@/components/ui/select"
 import { cities } from "./KnownLocations"
+import type { Dispatch, SetStateAction } from "react"
 
-type Props = {}
+type Props = {
+    location: string
+    setLocation: Dispatch<SetStateAction<string>>
+}
 
-export default function LocationDropdown({}: Props) {
+export default function LocationDropdown({ location, setLocation }: Props) {
 
     return (
-        <Select aria-items={cities}>
+        <Select value={location} onChange={(value) => {if(value !== null) setLocation(String(value))}} placeholder="Select a City">
             <SelectTrigger className="w-[180px]">
                 <SelectValue aria-placeholder="Theme" />
             </SelectTrigger>
             <SelectContent>
                 <SelectGroup>
                 {cities.map((item) => (
-                    <SelectItem key={item.value} value={item.value}>
+                    <SelectItem key={item.value} value={item.value} id={item.value}>
                     {item.label}
                     </SelectItem>
                 ))}
