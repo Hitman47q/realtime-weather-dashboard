@@ -8,8 +8,11 @@ This will be the best gift for myself for the new year to remember that everythi
 Leaflet (for the interactive map)
 Open Meteo (for real-time weather description api)
 Svgr (for making SVGs a react component to use easily)
-Tailwind (for style (if there is any))
-OpenWeatherMap (for weather icons api)
+Tailwind (for style)
+OpenWeatherMap (for weather icons api, and for map layers)
+ZOD (for formatting the api response before the app uses it)
+ShadCN (for interactive elements like dropdown)
+MapTiler (for map dark mod)
 
 ## How You Can Have A Look
 
