@@ -12,7 +12,7 @@ Tailwind (for style) \
 OpenWeatherMap (for weather icons api, and for map layers) \
 ZOD (for formatting the api response before the app uses it) \
 ShadCN (for interactive elements like dropdown) \
-MapTiler (for map dark mod) \
+MapTiler (for map dark mod)
 
 ## How You Can Have A Look
 
