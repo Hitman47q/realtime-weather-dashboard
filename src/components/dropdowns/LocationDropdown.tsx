@@ -14,7 +14,10 @@ export default function LocationDropdown({ location, setLocation }: Props) {
             <SelectTrigger className="w-[180px]">
                 <SelectValue aria-placeholder="Theme" />
             </SelectTrigger>
-            <SelectContent>
+            <SelectContent className="z-1001">
+                { location === 'custom' && <SelectItem value='custom' id='custom'>
+                    Custom
+                </SelectItem>}
                 <SelectGroup>
                 {cities.map((item) => (
                     <SelectItem key={item.value} value={item.value} id={item.value}>
